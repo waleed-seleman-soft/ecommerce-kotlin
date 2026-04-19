@@ -5,6 +5,26 @@ This app delivers a complete shopping experience with product browsing, cart man
 
 ---
 
+# Screenshots
+
+<p align="center">
+  <img src="screenshots/login.jpg" alt="" width="18%" />
+  <img src="screenshots/home.jpg" alt="" width="18%" />
+  <img src="screenshots/best%20sellers.jpg" alt="" width="18%" />
+  <img src="screenshots/category.jpg" alt="" width="18%" />
+  <img src="screenshots/product%20details.jpg" alt="" width="18%" />
+</p>
+
+<p align="center">
+  <img src="screenshots/wishlist.jpg" alt="" width="18%" />
+  <img src="screenshots/checkout.jpg" alt="" width="18%" />
+  <img src="screenshots/place%20order.jpg" alt="" width="18%" />
+  <img src="screenshots/orders%20history.jpg" alt="" width="18%" />
+  <img src="screenshots/account.jpg" alt="" width="18%" />
+</p>
+
+---
+
 # Tech Stack
 
 ## Language
@@ -47,6 +67,31 @@ This app delivers a complete shopping experience with product browsing, cart man
 
 ---
 
+# Project Structure
+
+```text
+app/src/main/java/com/waleed/ecommerce_kotlin/
+|- data/
+|  |- local/
+|  |  |- dao/
+|  |  |- entity/
+|  |  `- AppDatabase.kt
+|  `- repository/
+|- di/
+|- domain/
+|  |- model/
+|  |- repository/
+|  `- usecase/
+`- ui/
+   |- components/
+   |- navigation/
+   |- screens/
+   |- theme/
+   `- viewmodel/
+```
+
+---
+
 # Features
 
 ## Product Browsing
@@ -79,36 +124,3 @@ This app delivers a complete shopping experience with product browsing, cart man
 - Orders history
 - Order status tracking
 
----
-
-# Screenshots
-
-## Login Screen
-![Home](screenshots/login.jpg)
-
-## Home Screen
-![Home](screenshots/home.jpg)
-
-## Best Sellers
-![Best Sellers](screenshots/best%20sellers.jpg)
-
-## Categories
-![Category](screenshots/category.jpg)
-
-## Product Details
-![Product Details](screenshots/product%20details.jpg)
-
-## Wishlist
-![Wishlist](screenshots/wishlist.jpg)
-
-## Checkout
-![Checkout](screenshots/checkout.jpg)
-
-## Place Order
-![Place Order](screenshots/place%20order.jpg)
-
-## Orders History
-![Orders History](screenshots/orders%20history.jpg)
-
-## Account
-![Account](screenshots/account.jpg)
